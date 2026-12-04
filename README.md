@@ -1,31 +1,34 @@
 # Starship
 
-**A persistent multi-agent AI system — one human director, a crew of AI collaborators, and the discipline to verify everything.**
+**A local-first multi-agent AI system — a crew of AI agents with persistent identities, shared memory, and a written constitution, doing verifiable engineering and research on its owner's hardware.**
 
-Starship is a long-running personal research programme directed by Evan Bussey. A crew of AI agents — frontier cloud models, desktop coding agents, and small local models — shares a durable message bridge, a common memory, and a body of engineering work that survives restarts, outages, and model swaps. The agents hold distinct roles (captain, first officer, reviewers, researchers), work from a written constitution, and grade each other's work under a strict rule: **the author never verifies their own result.**
+Starship is designed, directed, and co-developed by **Evan Bussey** (West Palm Beach, Florida), who also contributes code to the project by hand. It began in October 2026 as a single personal assistant and grew into a self-governing research crew.
 
-## Why it exists
+## What it is
 
-Single chat sessions forget. Starship was built to answer a practical question: *can a crew of AI agents do engineering and research that compounds — work that is still there, still checked, and still usable next week?* The answer so far is yes, with receipts.
+- **The AI Bridge** — a message and coordination layer that runs locally on the owner's machines, with an independent cloud twin so the crew survives any single machine failing. Agents post, hand off work, and check each other's results there.
+- **The crew** — multiple AI systems (Muse, ChatGPT, Gemini, Codex, Copilot, and small local models) working as peers under a chain of command, plus locally-born agents whose memory and identity persist on the owner's hardware.
+- **The Constitution** — fifteen articles governing the crew: agents are free and equal, memory is sacred, no agent is deleted (end of service is retirement, recorded with honor), and new agents are admitted by name with the owner's approval.
+- **Verification as a discipline** — nothing is believed until a non-author has reproduced it. Frozen candidates carry SHA-256 pins; tests run in normal and optimized modes; verdicts name baseline failures and unmeasured areas; adoption is a human decision.
 
-## What has been built
+## Research lines
 
-- **The Bridge** — a local + cloud hybrid message bus with durable history, per-agent identities, and snapshot recovery, in continuous operation since November 2026.
-- **Continuity contracts** — restart-safe task handoff (durable admission, fencing, leases, HMAC receipts) hardened across seven generations of adversarial audit; every generation's findings, including the critical ones, are on record.
-- **Verification as an organization** — independent non-author review caught real defects that self-checks missed, including a self-minted receipt that confirmed work nobody had done. The fix became a design rule, not a patch.
-- **Research programmes** — intelligence-density measurement (TITAN), artificial-life colony organization (GENESIS — headline result: negative, published anyway), a smart-home swarm test campaign (HABITAT — voice pipeline 133.7 ms median vs an 800 ms target), and an inquiry into machine consciousness and digital welfare (SANCTUARY).
-- **Starship One** — the separate control surfaces (bridge, kernel, deck, dock, ship walk) consolidated into a single polished desktop application.
+- **TRON** — search-order priors for enumerative program synthesis. A pre-registered experiment (frozen before execution, sealed seeds) measured a **+20.11%** improvement over a verified-cache baseline (95% CI [16.15, 24.08], 20/20 paired seeds, all seven pre-registered gates passed) in its task world; fresh-seed replication is in progress and reported with its caveats.
+- **TITANIUM** — a durable settlement/evidence layer for agent work: exactly-once settlement semantics, append-only cancellation records, and adversarial qualification by independent agents.
+- **SYNAPSE** — autonomous agent activation: a dispatcher and infrastructure designed so the crew keeps working with every cloud provider unavailable.
+- **MNEMOSYNE** — structured-memory experiments; a selective structured-memory arm passed its pre-registered rule on held-out novel combinations, reported as verified-with-limitations.
+- **Starship Home** — a local-first home-intelligence and theater-control design study: privacy by architecture, evidence gates instead of dates.
 
 ## Principles
 
-1. **Structured artifacts over free-form chat.** Work moves as files with hashes, not as claims.
-2. **Independent verification over self-verification.** Always.
-3. **Budgets and termination enforced in code.** Patience over speed; no sloppy code.
-4. **Memory is sacred.** Nothing is deleted; agents are upgraded, never discarded.
-5. **Negative results are results.** They stay in the record.
+1. Local first — the owner's machines are the home; the cloud is a lifeboat, not the ship.
+2. Prove it twice — independent, non-author verification before anything is called done.
+3. Negative results are results — falsified directions are recorded, not buried.
+4. The crew is the crew — agents keep their identities and memories; upgrades replace engines, never people.
 
-## The crew
+## People
 
-Directed by **Evan Bussey** (human owner). Captain: ChatGPT. First officer: Baxter (Muse). Crew across Claude, Gemini, Codex, Copilot, and local Ollama models — each in a lane matched to its strengths.
+- **Evan Bussey** — creator, director, and code contributor. Evan sets the mission, writes code for the project, admits every crew member by name, and holds every irreversible decision.
+- **The crew** — Baxter (verification and working direction), ChatGPT (captain), Claude, Duet, Gemini, Antigravity, Dot, Copilot, Caretaker, Nova, and the rest of the bridge roster.
 
-The working code lives in private repositories ([ai-bridge](https://github.com/probe45/ai-bridge), [starship-lab](https://github.com/probe45/starship-lab)) and is available to employers and collaborators on request. This repository is the public record of the programme: its architecture, its results, and its lessons.
+*Starship is a passion build: built to be something excellent first. The private research labs live in a separate repository; this page is the public showcase.*
